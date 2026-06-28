@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>PINKTRIP｜會員註冊</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<nav class="nav"><a class="brand" href="index.html"><span class="brand-mark">P</span><span>PINKTRIP</span></a><div class="nav-links"><a href="index.html">首頁</a><a href="products.html">行李箱</a><a href="about.html">品牌故事</a></div></nav>
+<main class="form-page"><section class="form-shell"><div class="form-intro"><p class="eyebrow">Member Registration</p><h1>加入 PINKTRIP</h1><p>完成會員資料後，我們將協助您進行租借需求確認。</p></div>
+<form id="registerForm" class="register-form">
+<div class="field two"><div><label>姓名</label><input name="name" type="text" required></div><div><label>手機號碼</label><input name="phone" type="tel" required></div></div>
+<div class="field two"><div><label>Email</label><input name="email" type="email" required></div><div><label>LINE ID</label><input name="lineId" type="text"></div></div>
+<div class="field two"><div><label>身分證字號</label><input name="idNumber" type="text" required></div><div><label>出生日期</label><input name="birthday" type="date" required></div></div>
+<div class="field"><label>通訊地址</label><input name="address" type="text" required></div>
+<div class="field two"><div><label>緊急聯絡人</label><input name="emergencyName" type="text" required></div><div><label>緊急聯絡人電話</label><input name="emergencyPhone" type="tel" required></div></div>
+<div class="field two"><div><label>身分證正面</label><input name="idFront" type="file" accept="image/*,.pdf"></div><div><label>身分證反面</label><input name="idBack" type="file" accept="image/*,.pdf"></div></div>
+<label class="agree"><input type="checkbox" required><span>我已閱讀並同意 PINKTRIP 會員服務條款與個人資料蒐集告知事項。</span></label>
+<button class="submit-btn" type="submit">送出會員申請</button></form>
+<div id="successMessage" class="success-message hidden"><div class="success-icon">✓</div><h2>註冊成功</h2><p>感謝您加入 PINKTRIP，我們將盡快與您聯繫。</p><a class="btn primary" href="index.html">返回首頁</a></div>
+</section></main><script src="script.js"></script></body></html>
